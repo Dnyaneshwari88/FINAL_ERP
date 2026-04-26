@@ -1,0 +1,6 @@
+<svg id="Item_Master" data-name="Item Master" xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25">
+  <path id="Path_5" data-name="Path 5" d="M0,0H25V25H0Z" fill="none"/>
+  <path id="Path_6" data-name="Path 6" d="M2.589,20.539l1.4.589V11.624L1.447,17.792a2.129,2.129,0,0,0,1.142,2.747Zm20.434-3.895-5.2-12.6A2.083,2.083,0,0,0,15.1,2.908L7.378,6.118A2.1,2.1,0,0,0,6.089,8.013a1.972,1.972,0,0,0,.157.842l5.2,12.6a2.093,2.093,0,0,0,1.918,1.295,2.159,2.159,0,0,0,.807-.158l7.712-3.211A2.1,2.1,0,0,0,23.023,16.645Zm-9.641,4L8.185,8.055l7.7-3.2h.01l5.187,12.579-7.7,3.211Z" fill="#4b4b4b"/>
+  <circle id="Ellipse_1" data-name="Ellipse 1" cx="1" cy="1" r="1" transform="translate(10.455 8.364)" fill="#4b4b4b"/>
+  <path id="Path_7" data-name="Path 7" d="M5.88,19.75a2.006,2.006,0,0,0,2,2H9.33L5.88,13.41Z" transform="translate(0.286 1)" fill="#4b4b4b"/>
+</svg>

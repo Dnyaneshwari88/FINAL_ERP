@@ -1,0 +1,1 @@
+﻿import pool from './config/db'; async function run() { try { const [rows] = await pool.query('DESCRIBE students'); console.log(rows); process.exit(0); } catch(e) { console.error(e); process.exit(1); } } run();

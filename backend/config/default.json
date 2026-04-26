@@ -1,0 +1,18 @@
+{
+    "db": {
+        "host": "nutra-meagor.e.aivencloud.com",
+        "port": 22420,
+        "user": "avnadmin",
+        "password": "YOUR_AIVEN_PASSWORD",
+        "database": "mmcoe"
+    },
+    "jwt": {
+        "secret": "37789be3045eb97d147bedef7da46b7f"
+    },
+    "email": {
+        "resend_key": "re_9xbvVQNx_3DR8RgubfnmNo2CT1Zt4KcR1"
+    },
+    "frontend": {
+        "url": "http://localhost:5173/"
+    }
+}

@@ -1,0 +1,1 @@
+﻿import pool from './config/db'; async function run() { try { console.log(await pool.query('DESCRIBE hostels')); console.log(await pool.query('DESCRIBE rooms')); console.log(await pool.query('DESCRIBE room_types')); console.log(await pool.query('DESCRIBE room_allocations')); process.exit(0); } catch(e) { console.error(e); process.exit(1); } } run();

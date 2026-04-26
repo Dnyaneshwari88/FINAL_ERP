@@ -1,0 +1,11 @@
+<svg id="Inventory_Stock" data-name="Inventory &amp; Stock" xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25">
+  <g id="Group_5" data-name="Group 5">
+    <rect id="Rectangle_4" data-name="Rectangle 4" width="25" height="25" fill="none"/>
+  </g>
+  <g id="Group_7" data-name="Group 7" transform="translate(2 2)">
+    <g id="Group_6" data-name="Group 6">
+      <path id="Path_10" data-name="Path 10" d="M21.031,2H3.969A1.966,1.966,0,0,0,2,3.969V7.906A1.976,1.976,0,0,0,3.313,9.757V21.031A1.966,1.966,0,0,0,5.281,23H19.719a1.966,1.966,0,0,0,1.969-1.969V9.757A1.976,1.976,0,0,0,23,7.906V3.969A1.966,1.966,0,0,0,21.031,2Zm0,5.906H3.969V3.969H21.031ZM5.281,21.031V9.875H19.719V21.031Z" transform="translate(-2 -2)" fill="#4b4b4b"/>
+      <rect id="Rectangle_5" data-name="Rectangle 5" width="4" height="1.5" transform="translate(8.5 10.759)" fill="#4b4b4b"/>
+    </g>
+  </g>
+</svg>

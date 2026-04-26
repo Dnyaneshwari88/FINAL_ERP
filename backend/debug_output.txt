@@ -1,0 +1,106 @@
+--- Hostels ---
+[
+  {
+    "id": 5,
+    "name": "DM's hostel",
+    "total_beds": 1,
+    "occupied": 10,
+    "vacant": 90
+  },
+  {
+    "id": 6,
+    "name": "Kalyani Karpe",
+    "total_beds": 0,
+    "occupied": 70,
+    "vacant": 30
+  },
+  {
+    "id": 8,
+    "name": "DM's hostel",
+    "total_beds": 8,
+    "occupied": 0,
+    "vacant": 0
+  }
+]
+
+--- Rooms ---
+[
+  {
+    "id": 1,
+    "room_number": "101",
+    "hostel_id": 5,
+    "room_type_id": 3
+  },
+  {
+    "id": 2,
+    "room_number": "107",
+    "hostel_id": 5,
+    "room_type_id": 3
+  },
+  {
+    "id": 3,
+    "room_number": "202",
+    "hostel_id": 5,
+    "room_type_id": 3
+  }
+]
+
+--- Room Types ---
+[
+  {
+    "id": 3,
+    "type_name": "2 beds",
+    "total_students": 2
+  },
+  {
+    "id": 4,
+    "type_name": "4 beds",
+    "total_students": 4
+  },
+  {
+    "id": 6,
+    "type_name": "6 beds",
+    "total_students": 6
+  }
+]
+
+--- Room Allocations ---
+[
+  {
+    "id": 1,
+    "room_id": 2,
+    "student_name": "Kalyni Karpe"
+  },
+  {
+    "id": 2,
+    "room_id": 2,
+    "student_name": "Dnyaneshwari Gade"
+  },
+  {
+    "id": 3,
+    "room_id": 1,
+    "student_name": "John Doe"
+  }
+]
+
+--- Calculated Occupancy Query ---
+[
+  {
+    "id": 5,
+    "name": "DM's hostel",
+    "dynamic_occupied": 3,
+    "dynamic_capacity": "6"
+  },
+  {
+    "id": 6,
+    "name": "Kalyani Karpe",
+    "dynamic_occupied": 0,
+    "dynamic_capacity": "0"
+  },
+  {
+    "id": 8,
+    "name": "DM's hostel",
+    "dynamic_occupied": 0,
+    "dynamic_capacity": "0"
+  }
+]

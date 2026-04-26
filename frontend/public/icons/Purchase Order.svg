@@ -1,0 +1,10 @@
+<svg id="Purchase_Order" data-name="Purchase Order" xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25">
+  <path id="Path_11" data-name="Path 11" d="M0,0H25V25H0Z" fill="none"/>
+  <g id="Group_8" data-name="Group 8" transform="translate(3 2)">
+    <path id="Path_12" data-name="Path 12" d="M20.417,3.575,18.833,2,17.25,3.575,15.667,2,14.083,3.575,12.5,2,10.917,3.575,9.333,2,7.75,3.575,6.167,2V16.7H3v3.15A3.154,3.154,0,0,0,6.167,23H18.833A3.154,3.154,0,0,0,22,19.85V2ZM15.667,20.9h-9.5a1.056,1.056,0,0,1-1.056-1.05V18.8H15.667Zm4.222-1.05a1.056,1.056,0,0,1-2.111,0V16.7h-9.5V5.15H19.889Z" transform="translate(-3 -2)" fill="#4b4b4b"/>
+    <rect id="Rectangle_6" data-name="Rectangle 6" width="6" height="2" transform="translate(6.5 5.278)" fill="#4b4b4b"/>
+    <rect id="Rectangle_7" data-name="Rectangle 7" width="2" height="2" transform="translate(13.813 5.278)" fill="#4b4b4b"/>
+    <rect id="Rectangle_8" data-name="Rectangle 8" width="6" height="2" transform="translate(6.5 8.444)" fill="#4b4b4b"/>
+    <rect id="Rectangle_9" data-name="Rectangle 9" width="2" height="2" transform="translate(13.813 8.444)" fill="#4b4b4b"/>
+  </g>
+</svg>

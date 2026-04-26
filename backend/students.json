@@ -1,0 +1,28 @@
+[
+  {
+    "id": 12,
+    "name": "k test",
+    "student_id": "BI15",
+    "department": "it",
+    "year": "2025",
+    "address": null,
+    "contact": null,
+    "email": "k@test.com",
+    "created_at": "2026-03-27T22:08:23.000Z",
+    "father_contact": null,
+    "profile_picture": null
+  },
+  {
+    "id": 13,
+    "name": "Dnyaneshwari Gade",
+    "student_id": "BI17",
+    "department": "IT",
+    "year": "2025",
+    "address": "PUNE",
+    "contact": "8787876765",
+    "email": "",
+    "created_at": "2026-03-27T22:09:09.000Z",
+    "father_contact": null,
+    "profile_picture": null
+  }
+]
